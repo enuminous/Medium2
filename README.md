@@ -1,5 +1,7 @@
 # Medium2 writing archive
 
+> **2026-11-30 scientific correction:** [Archive claim correction index](RESEARCH_CORRECTIONS_2026-11-30.md). Historical assertions of verified Millennium Prize problem solutions are withdrawn as established results; equivalence between different EFMW equations is unresolved. Original article exports are preserved, not endorsed as current research. [Central corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
